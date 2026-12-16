@@ -1,0 +1,17 @@
+services:
+  mockpass:
+    build:
+      context: .
+      args:
+        - IMAGE_PROXY
+    user: "${MOCK_UID:-10001}:${MOCK_GID:-10001}"
+    ports:
+      - "${MOCK_HOST:-127.0.0.1}:5156:5156"
+    volumes:
+      - "${MOCK_CONFIG_DIR:-./config}:/config"
+    environment:
+      - MOCK_CONFIG_FILE
+      - MOCK_ISSUER
+      - MOCK_AUTO_LOGIN
+      - MOCK_TELEMETRY
+      - CI

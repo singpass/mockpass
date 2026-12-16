@@ -1,0 +1,14 @@
+{{define "title"}}Consent{{end}}
+{{define "content"}}
+<h1>{{.AppName}} is asking for your Myinfo data</h1>
+<p>Purpose: {{.Purpose}}</p>
+<fieldset>
+<legend>Data requested</legend>
+<ul>{{range .Scopes}}<li><code>{{.}}</code></li>{{end}}</ul>
+</fieldset>
+<form method="post" action="{{.Action}}">
+<input type="hidden" name="session" value="{{.Session}}">
+<button type="submit" name="action" value="approve">I agree</button>
+<button type="submit" name="action" value="cancel">Cancel</button>
+</form>
+{{end}}

@@ -1,0 +1,75 @@
+# yaml-language-server: $schema=http://localhost:5156/_mock/schema.json
+# Starter config written by mockpass because no config file existed.
+# Edit it for your own apps and test users; mockpass uses only what is in this file.
+# The starter apps share two client key pairs. Their private halves are in the mockpass repo:
+# keys/starter-client.private.jwks.json
+
+profile: stg
+
+users:
+  - uinfin: S1234567D
+    name: TAN AH KOW
+    email: tan.ah.kow@example.com
+    mobileno: "+6591234567"
+  - uinfin: S9812381D
+    name: LIM MEI LING
+  - uinfin: Y1234567P
+    name: JOHN SMITH
+    accountType: foreign
+    foreignId: G730Z-H5P96
+    foreignIdCoi: MY
+
+apps:
+  - clientId: tACExQwj0mYCb8eG3YsNlWH3jP0JJRQr
+    appType: login
+    name: Starter Login App
+    redirectUrls: [http://localhost:3000/callback]
+    jwks:
+      object:
+        keys:
+          - kty: EC
+            crv: P-256
+            kid: mockpass-starter-sig
+            use: sig
+            alg: ES256
+            x: BWJNnrZ8a-X2iGxkrpm_1fu3gxh9tTdHeKHvaSngZY4
+            y: 8VBCTjfj-Mjtp2YdGjVpTY1Rr301b7NPn3OarVWt6tk
+          - kty: EC
+            crv: P-256
+            kid: mockpass-starter-enc
+            use: enc
+            alg: ECDH-ES+A256KW
+            x: YbwWdwbT_SpFrSqBHQGwxC7nhuiuGd_K6A64coP9Q94
+            y: 2bFbyGVvAQkljtwghAvS218AIaMvKDssFNCkwT19QFk
+    scopes: [openid, user.identity, name, email, mobileno]
+    authenticationContextTypes: [APP_AUTHENTICATION_DEFAULT]
+    assuranceLevel: 2
+    allowedAcr: [2, 3]
+    authenticationMethods: [qr-passkey, username-password]
+
+  - clientId: wjSjAja0QhOfpBMKCkCb61kpYtaxj6qT
+    appType: myinfo
+    name: Starter Myinfo App
+    redirectUrls: [http://localhost:3000/callback]
+    jwks:
+      object:
+        keys:
+          - kty: EC
+            crv: P-256
+            kid: mockpass-starter-sig
+            use: sig
+            alg: ES256
+            x: BWJNnrZ8a-X2iGxkrpm_1fu3gxh9tTdHeKHvaSngZY4
+            y: 8VBCTjfj-Mjtp2YdGjVpTY1Rr301b7NPn3OarVWt6tk
+          - kty: EC
+            crv: P-256
+            kid: mockpass-starter-enc
+            use: enc
+            alg: ECDH-ES+A256KW
+            x: YbwWdwbT_SpFrSqBHQGwxC7nhuiuGd_K6A64coP9Q94
+            y: 2bFbyGVvAQkljtwghAvS218AIaMvKDssFNCkwT19QFk
+    scopes: [openid, uinfin, name]
+    purpose: Testing a Myinfo integration
+    assuranceLevel: 2
+    allowedAcr: [2]
+    authenticationMethods: [qr-passkey, username-password]

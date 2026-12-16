@@ -1,0 +1,21 @@
+{{define "title"}}Log in{{end}}
+{{define "content"}}
+<h1>Log in to {{.AppName}}</h1>
+{{if .Problem}}<p class="problem">{{.Problem}}</p>{{end}}
+<form method="post" action="{{.Action}}">
+<input type="hidden" name="session" value="{{.Session}}">
+<fieldset>
+<legend>Who is logging in</legend>
+{{if .Users}}<label>User
+<select name="uinfin">{{range .Users}}<option value="{{.UINFIN}}"{{if eq .UINFIN $.SelectedUser}} selected{{end}}>{{.UINFIN}}{{if .Name}} ({{.Name}}){{end}}</option>{{end}}</select>
+</label>
+<p class="notice">Users come from the users list in your mockpass config file.</p>
+{{else}}<p class="problem">The mockpass config file has no users. Add one under users to log in.</p>{{end}}
+</fieldset>
+<fieldset>
+<legend>How they log in</legend>
+{{range .Methods}}<label><input type="radio" name="amr" value="{{.AMR}}"{{if .Checked}} checked{{end}}> {{.Label}} <code>{{.AMR}}</code></label>
+{{end}}</fieldset>
+<button type="submit" name="action" value="login">Log in</button>
+</form>
+{{end}}

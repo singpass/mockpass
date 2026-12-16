@@ -1,0 +1,6 @@
+.claude/plans/
+.claude/worktrees
+.claude/settings.local.json
+reports/
+.go/
+/config/

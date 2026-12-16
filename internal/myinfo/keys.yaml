@@ -1,0 +1,389 @@
+# Person keys from the Myinfo v5 spec 2026-09-30; meta keys (classification, source, lastupdated, unavailable) and $replace are allowed inside any attribute
+academicqualifications:
+  certificates:
+    - content: {value}
+      name: {value}
+      opencertificate:
+        id: {value}
+        primary: {value}
+      opencertificateindicator: {value}
+  transcripts:
+    - explanatorynotes: {value}
+      name: {value}
+      results:
+        - grade: {value}
+          level: {value}
+          subgrade: {value}
+          subject: {value}
+          subsubject: {value}
+      yearattained: {value}
+aliasname: {value}
+birthcountry: {code, desc}
+chas:
+  cardtype: {code, desc}
+  expirydate: {value}
+  indicator: {code, desc}
+  issuedate: {value}
+  name: {value}
+childrenbirthrecords:
+  - aliasname: {value}
+    birthcertno: {value}
+    dialect: {code, desc}
+    dob: {value}
+    hanyupinyinaliasname: {value}
+    hanyupinyinname: {value}
+    lifestatus: {code, desc}
+    marriedname: {value}
+    name: {value}
+    race: {code, desc}
+    secondaryrace: {code, desc}
+    sex: {code, desc}
+    sgcitizenatbirthind: {value}
+    tob: {value}
+    vaccinationrequirements:
+      - fulfilled: {value}
+        requirement: {code, desc}
+countryofmarriage: {code, desc}
+cpfbalances:
+  ma: {value}
+  oa: {value}
+  ra: {value}
+  sa: {value}
+cpfcontributions:
+  history:
+    - amount: {value}
+      date: {value}
+      employer: {value}
+      month: {value}
+cpfemployers:
+  history:
+    - employer: {value}
+      month: {value}
+cpfhousingwithdrawal:
+  withdrawaldetails:
+    - accruedinterestamt: {value}
+      address:
+        block: {value}
+        building: {value}
+        country: {code, desc}
+        floor: {value}
+        postal: {value}
+        street: {value}
+        type:
+        unit: {value}
+        line1: {value}
+        line2: {value}
+      monthlyinstalmentamt: {value}
+      principalwithdrawalamt: {value}
+      totalamountofcpfallowedforproperty: {value}
+cpfinvestmentscheme:
+  account:
+    agentbankcode: {value}
+    invbankacctno: {value}
+  saqparticipationstatus: {code, desc}
+  sdsnetshareholdingqty: {value}
+dialect: {code, desc}
+divorcedate: {value}
+dob: {value}
+drivinglicence:
+  comstatus: {code, desc}
+  disqualification:
+    enddate: {value}
+    startdate: {value}
+  pdl:
+    classes:
+      - class: {value}
+        issuedate: {value}
+    expirydate: {value}
+    validity: {code, desc}
+  photocardserialno: {value}
+  qdl:
+    classes:
+      - class: {value}
+        issuedate: {value}
+    expirydate: {value}
+    validity: {code, desc}
+  revocation:
+    enddate: {value}
+    startdate: {value}
+  suspension:
+    enddate: {value}
+    startdate: {value}
+  totaldemeritpoints: {value}
+email: {value}
+employment: {value}
+employmentsector: {value}
+hanyupinyinaliasname: {value}
+hanyupinyinname: {value}
+hdbownership:
+  - address:
+      block: {value}
+      building: {value}
+      country: {code, desc}
+      floor: {value}
+      postal: {value}
+      street: {value}
+      type:
+      unit: {value}
+    balanceloanrepayment:
+      months: {value}
+      years: {value}
+    dateofownershiptransfer: {value}
+    dateofpurchase: {value}
+    hdbtype: {code, desc}
+    leasecommencementdate: {value}
+    loangranted: {value}
+    monthlyloaninstalment: {value}
+    noofowners: {value}
+    originalloanrepayment: {value}
+    outstandinginstalment: {value}
+    outstandingloanbalance: {value}
+    purchaseprice: {value}
+    termoflease: {value}
+hdbtype: {code, desc}
+housingtype: {code, desc}
+ltavocationallicences:
+  bavl:
+    expirydate: {value}
+    licencename: {value}
+    status: {code, desc}
+    vocationallicencenumber: {value}
+  bdvl:
+    expirydate: {value}
+    licencename: {value}
+    status: {code, desc}
+    vocationallicencenumber: {value}
+  odvl:
+    expirydate: {value}
+    licencename: {value}
+    status: {code, desc}
+    vocationallicencenumber: {value}
+  pdvl:
+    expirydate: {value}
+    licencename: {value}
+    status: {code, desc}
+    vocationallicencenumber: {value}
+  tdvl:
+    expirydate: {value}
+    licencename: {value}
+    status: {code, desc}
+    vocationallicencenumber: {value}
+marital: {code, desc}
+marriagecertno: {value}
+marriagedate: {value}
+marriedname: {value}
+merdekagen:
+  eligibility: {value}
+mobileno:
+  areacode: {value}
+  nbr: {value}
+  prefix: {value}
+name: {value}
+nationality: {code, desc}
+noa:
+  amount: {value}
+  category: {value}
+  employment: {value}
+  interest: {value}
+  rent: {value}
+  taxclearance: {value}
+  trade: {value}
+  yearofassessment: {value}
+noa-basic:
+  amount: {value}
+  yearofassessment: {value}
+noahistory:
+  noas:
+    - amount: {value}
+      category: {value}
+      employment: {value}
+      interest: {value}
+      rent: {value}
+      taxclearance: {value}
+      trade: {value}
+      yearofassessment: {value}
+noahistory-basic:
+  noas:
+    - amount: {value}
+      yearofassessment: {value}
+occupation: {value}
+ownerprivate: {value}
+partialuinfin: {value}
+passexpirydate: {value}
+passportexpirydate: {value}
+passportnumber: {value}
+passstatus: {value}
+passtype: {code, desc}
+pioneergen:
+  eligibility: {value}
+race: {code, desc}
+regadd:
+  block: {value}
+  building: {value}
+  country: {code, desc}
+  floor: {value}
+  postal: {value}
+  street: {value}
+  type:
+  unit: {value}
+  line1: {value}
+  line2: {value}
+residentialstatus: {code, desc}
+secondaryrace: {code, desc}
+sex: {code, desc}
+sponsoredchildrenrecords:
+  - aliasname: {value}
+    birthcountry: {code, desc}
+    dialect: {code, desc}
+    dob: {value}
+    hanyupinyinaliasname: {value}
+    hanyupinyinname: {value}
+    lifestatus: {code, desc}
+    marriedname: {value}
+    name: {value}
+    nationality: {code, desc}
+    nric: {value}
+    race: {code, desc}
+    scprgrantdate: {value}
+    secondaryrace: {code, desc}
+    sex: {code, desc}
+    vaccinationrequirements:
+      - fulfilled: {value}
+        requirement: {code, desc}
+uinfin: {value}
+vehicles:
+  - attachment1: {value}
+    attachment2: {value}
+    attachment3: {value}
+    chassisno: {value}
+    co2emission: {value}
+    coecategory: {value}
+    coeexpirydate: {value}
+    coemission: {value}
+    effectiveownership: {value}
+    enginecapacity: {value}
+    engineno: {value}
+    firstregistrationdate: {value}
+    iulabelno: {value}
+    make: {value}
+    maximumladenweight: {value}
+    maximumunladenweight: {value}
+    minimumparfbenefit: {value}
+    model: {value}
+    motorno: {value}
+    nooftransfers: {value}
+    noxemission: {value}
+    openmarketvalue: {value}
+    originalregistrationdate: {value}
+    pmemission: {value}
+    powerrate: {value}
+    primarycolour: {value}
+    propellant: {value}
+    quotapremium: {value}
+    roadtaxexpirydate: {value}
+    scheme: {value}
+    secondarycolour: {value}
+    status: {code, desc}
+    thcemission: {value}
+    type: {value}
+    vehicleno: {value}
+    vpc: {value}
+    yearofmanufacture: {value}
+healthcare_professions:
+  medical:
+    healthcare_professional_entity: {code, desc}
+    registration_number: {value}
+    registrations:
+      - register_id: {value}
+        register_type: {code, desc}
+        registration_type: {code, desc}
+        practising_certificate_start_date: {value}
+        practising_certificate_end_date: {value}
+        practice_status: {value}
+        registration_start_date: {value}
+        specialty_name: {value}
+        specialty_type: {code, desc}
+  dental:
+    healthcare_professional_entity: {code, desc}
+    registration_number: {value}
+    registrations:
+      - register_id: {value}
+        register_type: {code, desc}
+        registration_type: {code, desc}
+        practising_certificate_start_date: {value}
+        practising_certificate_end_date: {value}
+        practice_status: {value}
+        registration_start_date: {value}
+        specialty_name: {value}
+        specialty_type: {code, desc}
+  nursing:
+    healthcare_professional_entity: {code, desc}
+    registration_number: {value}
+    registrations:
+      - register_id: {value}
+        register_type: {code, desc}
+        registration_type: {code, desc}
+        practising_certificate_start_date: {value}
+        practising_certificate_end_date: {value}
+        practice_status: {value}
+        registration_start_date: {value}
+        specialty_name: {value}
+        specialty_type: {code, desc}
+  pharmacy:
+    healthcare_professional_entity: {code, desc}
+    registration_number: {value}
+    registrations:
+      - register_id: {value}
+        register_type: {code, desc}
+        registration_type: {code, desc}
+        practising_certificate_start_date: {value}
+        practising_certificate_end_date: {value}
+        practice_status: {value}
+        registration_start_date: {value}
+        specialty_name: {value}
+        specialty_type: {code, desc}
+  allied_health:
+    healthcare_professional_entity: {code, desc}
+    registration_number: {value}
+    registrations:
+      - register_id: {value}
+        register_type: {code, desc}
+        registration_type: {code, desc}
+        practising_certificate_start_date: {value}
+        practising_certificate_end_date: {value}
+        practice_status: {value}
+        registration_start_date: {value}
+        specialty_name: {value}
+        specialty_type: {code, desc}
+  optometry_opticianry:
+    healthcare_professional_entity: {code, desc}
+    registration_number: {value}
+    registrations:
+      - register_id: {value}
+        register_type: {code, desc}
+        registration_type: {code, desc}
+        practising_certificate_start_date: {value}
+        practising_certificate_end_date: {value}
+        practice_status: {value}
+        registration_start_date: {value}
+        specialty_name: {value}
+        specialty_type: {code, desc}
+  traditional_chinese_medicine:
+    healthcare_professional_entity: {code, desc}
+    registration_number: {value}
+    registrations:
+      - register_id: {value}
+        register_type: {code, desc}
+        registration_type: {code, desc}
+        practising_certificate_start_date: {value}
+        practising_certificate_end_date: {value}
+        practice_status: {value}
+        registration_start_date: {value}
+        specialty_name: {value}
+        specialty_type: {code, desc}
+public_officer_employments:
+  - title: {value}
+    type: {value}
+    email: {value}
+    agency: {code, desc}
+    department: {value}

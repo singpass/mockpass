@@ -1,0 +1,19 @@
+{{define "title"}}{{if .New}}Add user{{else}}Edit user{{end}}{{end}}
+{{define "content"}}
+{{template "mocknav" .}}
+{{template "confignotice"}}
+<h1>{{if .New}}Add user{{else}}Edit user{{end}}</h1>
+{{range .Problems}}<p class="problem">{{.}}</p>
+{{end}}<form method="post" action="{{.Action}}">
+<input type="hidden" name="version" value="{{.Version}}">
+<label>NRIC/FIN <input name="uinfin" value="{{.UINFIN}}" required></label>
+<label>UUID (blank derives one from the NRIC/FIN) <input name="uuid" value="{{.UUID}}" size="38"></label>
+<label>Name <input name="name" value="{{.Name}}"></label>
+<label>Email <input name="email" value="{{.Email}}"></label>
+<label>Mobile number <input name="mobileno" value="{{.Mobileno}}"></label>
+<label>Account type <select name="accountType">{{range .AccountTypes}}<option value="{{.Value}}"{{if .Selected}} selected{{end}}>{{.Label}}</option>{{end}}</select></label>
+<label>Foreign ID (foreign accounts only) <input name="foreignId" value="{{.ForeignID}}"></label>
+<label>Foreign ID country of issue (foreign accounts only) <input name="foreignIdCoi" value="{{.ForeignIDCOI}}"></label>
+<button type="submit">Save</button> <a href="/_mock/users">Cancel</a>
+</form>
+{{end}}

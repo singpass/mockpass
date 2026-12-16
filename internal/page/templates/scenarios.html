@@ -1,0 +1,11 @@
+{{define "title"}}Scenarios{{end}}
+{{define "content"}}
+{{template "mocknav" .}}
+<h1>Outage scenarios</h1>
+<p>Switch on a scenario to test how your app handles a Singpass or Myinfo outage. Changes apply at once, with no restart, and every request a scenario affects is named in the mockpass log. Scenarios are not saved: they are all off again after a restart.</p>
+{{if .Saved}}<p class="notice">Saved.</p>{{end}}
+<form method="post" action="{{.Action}}">
+{{range .Scenarios}}<label><input type="checkbox" name="{{.Name}}" value="on"{{if .On}} checked{{end}}> <strong>{{.Label}}</strong>: {{.Effect}}</label>
+{{end}}<button type="submit">Save</button>
+</form>
+{{end}}
