@@ -65,7 +65,7 @@ Set these as environment variables when you run the script, for example `MOCK_AU
 | `MOCK_CONFIG_FILE` | `mockpass.yaml`              | File name inside the `--config` folder, ending in `.yaml` or `.yml`.                                                 |
 | `MOCK_ISSUER`      | `http://localhost:5156/fapi` | Issuer the mock advertises in discovery, tokens and redirects. Set it when your app reaches the mock by another URL. |
 | `MOCK_AUTO_LOGIN`  | unset                        | Log every login in as this user, without the login page. See [Skipping the login page](#skipping-the-login-page).    |
-| `MOCK_HOST`        | `127.0.0.1`                  | Host address the port is published on. See the warning below.                                                        |
+| `MOCK_HOST`        | `127.0.0.1`                  | Host address the port is published on. `/_mock` has no login, so anyone who can reach it can change the config.      |
 
 To keep the config in your own repo, point the mock at it:
 
@@ -74,8 +74,6 @@ MOCK_CONFIG_FILE=mockpass.local.yaml ./mockpass.sh start --config ../acme-portal
 ```
 
 Containers on the mock's compose network, `mockpass_default`, reach the mock at `http://mockpass:5156`; set `MOCK_ISSUER=http://mockpass:5156/fapi` to match.
-
-> **Warning:** `/_mock` has no login, and it can rewrite the config and choose the next login. Keep the default `MOCK_HOST=127.0.0.1` on a laptop. Use `MOCK_HOST=0.0.0.0` only on a CI runner where your app can reach the mock only through the host.
 
 ## Configuring an app
 
@@ -119,13 +117,13 @@ Level 3 can be selected without Singpass approval, so you can build an LoA 3 flo
 
 ### Users
 
-| Field                       | Required | Use                                                                                        |
-| --------------------------- | -------- | ------------------------------------------------------------------------------------------ |
-| `uinfin`                    | Yes      | NRIC or FIN, e.g. `S1234567D`.                                                             |
-| `uuid`                      | No       | Fixed Singpass UUID. Otherwise one is derived from `uinfin`.                               |
-| `name`, `email`, `mobileno` | No       | Returned for the matching Login scopes, and in Myinfo.                                     |
-| `accountType`               | No       | `foreign` for a foreign account, with `foreignId` and `foreignIdCoi` (country of issue).   |
-| `myinfo`                    | No       | Myinfo v5 data for this user, merged over the built-in defaults. Unknown keys are refused. |
+| Field                       | Required | Use                                                                                      |
+| --------------------------- | -------- | ---------------------------------------------------------------------------------------- |
+| `uinfin`                    | Yes      | NRIC or FIN, e.g. `S1234567D`.                                                           |
+| `uuid`                      | No       | Fixed Singpass UUID. Otherwise one is derived from `uinfin`.                             |
+| `name`, `email`, `mobileno` | No       | Returned for the matching Login scopes, and in Myinfo.                                   |
+| `accountType`               | No       | `foreign` for a foreign account, with `foreignId` and `foreignIdCoi` (country of issue). |
+| `myinfo`                    | No       | Myinfo v5 data for this user, merged over the built-in defaults.                         |
 
 ### Consent page
 
