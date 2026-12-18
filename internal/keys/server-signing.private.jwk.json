@@ -1,0 +1,9 @@
+{
+  "crv": "P-256",
+  "d": "2V95U4SxUQzVPRXFG2QJbN8pRfFxzQi0h8qNNGnI1lw",
+  "kid": "mockpass-server-signing-key",
+  "kty": "EC",
+  "use": "sig",
+  "x": "iYKAXHA9_UzhC43BgxURyzUyuWxGMaiI7AIRdbDp9Tk",
+  "y": "LfIQgKzJ6IZXKatId96hM5kHYX5cREzSESTELOsZjDk"
+}

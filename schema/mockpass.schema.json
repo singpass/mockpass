@@ -1,0 +1,245 @@
+{
+  "type": "object",
+  "properties": {
+    "profile": {
+      "type": "string",
+      "enum": [
+        "stg",
+        "prd"
+      ]
+    },
+    "users": {
+      "type": [
+        "null",
+        "array"
+      ],
+      "items": {
+        "type": "object",
+        "properties": {
+          "uinfin": {
+            "type": "string"
+          },
+          "uuid": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          },
+          "email": {
+            "type": "string"
+          },
+          "mobileno": {
+            "type": "string"
+          },
+          "accountType": {
+            "type": "string",
+            "enum": [
+              "standard",
+              "foreign"
+            ]
+          },
+          "foreignId": {
+            "type": "string"
+          },
+          "foreignIdCoi": {
+            "type": "string"
+          },
+          "myinfo": {
+            "type": "object",
+            "additionalProperties": true
+          }
+        },
+        "required": [
+          "uinfin"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "apps": {
+      "type": [
+        "null",
+        "array"
+      ],
+      "items": {
+        "type": "object",
+        "properties": {
+          "clientId": {
+            "type": "string"
+          },
+          "appType": {
+            "type": "string",
+            "enum": [
+              "login",
+              "myinfo"
+            ]
+          },
+          "name": {
+            "type": "string"
+          },
+          "redirectUrls": {
+            "type": [
+              "null",
+              "array"
+            ],
+            "items": {
+              "type": "string"
+            }
+          },
+          "appLaunchUrls": {
+            "type": [
+              "null",
+              "array"
+            ],
+            "items": {
+              "type": "string"
+            }
+          },
+          "jwks": {
+            "type": "object",
+            "properties": {
+              "endpoint": {
+                "type": "string"
+              },
+              "object": {
+                "type": "object",
+                "additionalProperties": true
+              }
+            },
+            "additionalProperties": false
+          },
+          "scopes": {
+            "type": [
+              "null",
+              "array"
+            ],
+            "items": {
+              "type": "string"
+            }
+          },
+          "authenticationContextTypes": {
+            "type": [
+              "null",
+              "array"
+            ],
+            "items": {
+              "type": "string",
+              "enum": [
+                "CPF_CHANGE_PAYMENT_MODE",
+                "CPF_CHANGE_DAILY_WITHDRAWAL_LIMIT",
+                "CPF_PROFILE_UPDATE",
+                "CPF_LINK_BANK_ACCOUNT",
+                "CPF_FUNDS_TRANSFER",
+                "BANK_CASA_OPENING",
+                "BANK_CASA_INITIAL_USAGE",
+                "BANK_CARD_APPLICATION",
+                "BANK_CARD_INITIAL_USAGE",
+                "BANK_LOAN_APPLICATION",
+                "BANK_ADD_LOCAL_RECIPIENT",
+                "BANK_ADD_OVERSEAS_RECIPIENT",
+                "BANK_INCREASE_TRANSFER_LIMIT",
+                "BANK_REPORT_FRAUD_SUSPICIOUS_ACTIVITY",
+                "BANK_FUNDS_TRANSFER_LOCAL",
+                "BANK_REMIT_MONEY_OVERSEAS",
+                "BANK_REPORT_LOST_CARD",
+                "BANK_CHANGE_NOTIFICATION_METHOD",
+                "BANK_INCREASE_CREDIT_CARD_LIMIT",
+                "BANK_REQUEST_CASH_ADVANCE",
+                "BANK_INCREASE_INFLOW_OUTFLOW",
+                "BANK_ACTIVATE_DORMANT_ACCOUNT",
+                "BANK_LOGIN_NEW_DEVICE",
+                "BANK_LOGIN_UNFAMILIAR_IP",
+                "BANK_UPDATE_USER_INFORMATION",
+                "BANK_NEW_DEVICE_REGISTRATION",
+                "BANK_UNLOCK_MONEY_LOCK",
+                "BANK_GOOGLE_PAY_APPLE_PAY_CARD_ONBOARDING",
+                "TELCO_SIM_CARD_APPLICATION",
+                "TELCO_SIM_CARD_ACTIVATION",
+                "TELCO_CHANGE_ACCOUNT_DETAILS",
+                "TELCO_ACTIVATE_ROAMING",
+                "TELCO_CHANGE_NOTIFICATION_METHOD",
+                "FI_ACCOUNT_OPENING",
+                "FI_LINK_BANK_ACCOUNT",
+                "FI_INCREASE_TRANSFER_LIMIT",
+                "FI_INCREASE_WITHDRAWAL_LIMIT",
+                "FI_INITIATE_DEPOSIT",
+                "APP_PAYMENT_DEFAULT",
+                "APP_ACCOUNT_PASSWORD_CHANGE_DEFAULT",
+                "APP_ACCOUNT_PASSWORD_RESET_DEFAULT",
+                "APP_ACCOUNT_DETAILS_CHANGE_DEFAULT",
+                "APP_ONBOARDING_DEFAULT",
+                "APP_AUTHENTICATION_DEFAULT"
+              ]
+            }
+          },
+          "assuranceLevel": {
+            "type": "integer",
+            "enum": [
+              1,
+              2,
+              3
+            ]
+          },
+          "allowedAcr": {
+            "type": [
+              "null",
+              "array"
+            ],
+            "items": {
+              "type": "integer",
+              "enum": [
+                1,
+                2,
+                3
+              ]
+            }
+          },
+          "authenticationMethods": {
+            "type": [
+              "null",
+              "array"
+            ],
+            "items": {
+              "type": "string",
+              "enum": [
+                "qr-passkey",
+                "username-password"
+              ]
+            }
+          },
+          "purpose": {
+            "type": "string"
+          },
+          "enabled": {
+            "type": [
+              "null",
+              "boolean"
+            ]
+          },
+          "showConsent": {
+            "type": [
+              "null",
+              "boolean"
+            ]
+          }
+        },
+        "required": [
+          "clientId",
+          "appType",
+          "redirectUrls",
+          "jwks",
+          "scopes",
+          "assuranceLevel",
+          "allowedAcr",
+          "authenticationMethods"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "mockpass config",
+  "required": [
+    "apps"
+  ],
+  "additionalProperties": false
+}

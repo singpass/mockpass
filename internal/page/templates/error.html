@@ -1,0 +1,9 @@
+{{define "title"}}Error{{end}}
+{{define "content"}}
+<h1>Something went wrong</h1>
+<p>Error: <code>{{.Error}}</code></p>
+{{if .ErrorCode}}<p>Error code: <code>{{.ErrorCode}}</code></p>{{end}}
+{{if .RequestID}}<p>Request ID: <code>{{.RequestID}}</code></p>{{end}}
+{{if .Detail}}<p class="problem">{{.Detail}}</p>{{end}}
+{{if .Reload}}<p><a href="{{.Reload}}">Reload from the config file</a></p>{{end}}
+{{end}}

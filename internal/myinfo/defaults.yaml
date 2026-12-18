@@ -1,0 +1,90 @@
+# Default person for every test user, in Myinfo v5 shape (spec info.version 2026-09-30).
+# Values come from the spec examples; uinfin and partialuinfin are derived per user.
+
+academicqualifications: {classification: C, lastupdated: "2019-03-26", source: "1", unavailable: true}
+aliasname: {classification: C, lastupdated: "2019-03-26", source: "1", unavailable: true}
+birthcountry: {classification: C, code: SG, desc: SINGAPORE, lastupdated: "2019-03-26", source: "1"}
+chas: {classification: C, lastupdated: "2019-03-26", source: "1", unavailable: true}
+childrenbirthrecords: []
+countryofmarriage: {classification: C, lastupdated: "2019-03-26", source: "1", unavailable: true}
+cpfbalances:
+  ma: {classification: C, lastupdated: "2019-03-26", source: "1", unavailable: true}
+  oa: {classification: C, lastupdated: "2019-03-26", source: "1", unavailable: true}
+  ra: {classification: C, lastupdated: "2019-03-26", source: "1", unavailable: true}
+  sa: {classification: C, lastupdated: "2019-03-26", source: "1", unavailable: true}
+cpfcontributions: {classification: C, lastupdated: "2019-03-26", source: "1", unavailable: true}
+cpfemployers: {classification: C, lastupdated: "2019-03-26", source: "1", unavailable: true}
+cpfhousingwithdrawal: {classification: C, lastupdated: "2019-03-26", source: "1", unavailable: true}
+cpfinvestmentscheme:
+  account: {classification: C, lastupdated: "2019-03-26", source: "1", unavailable: true}
+  saqparticipationstatus: {classification: C, lastupdated: "2019-03-26", source: "1", unavailable: true}
+  sdsnetshareholdingqty: {classification: C, lastupdated: "2019-03-26", source: "1", unavailable: true}
+dialect: {classification: C, lastupdated: "2019-03-26", source: "1", unavailable: true}
+divorcedate: {classification: C, lastupdated: "2019-03-26", source: "1", unavailable: true}
+dob: {classification: C, lastupdated: "2019-03-26", source: "1", value: "1958-05-17"}
+drivinglicence: {classification: C, lastupdated: "2019-03-26", source: "1", unavailable: true}
+email: {classification: C, lastupdated: "2019-03-26", source: "1", unavailable: true}
+employment: {classification: C, lastupdated: "2019-03-26", source: "1", value: ALPHA}
+employmentsector: {classification: C, lastupdated: "2019-03-26", source: "1", unavailable: true}
+hanyupinyinaliasname: {classification: C, lastupdated: "2019-03-26", source: "1", unavailable: true}
+hanyupinyinname: {classification: C, lastupdated: "2019-03-26", source: "1", unavailable: true}
+hdbownership: []
+hdbtype: {classification: C, code: "112", desc: 2-ROOM FLAT (HDB), lastupdated: "2019-03-26", source: "1"}
+healthcare_professions:
+  allied_health: {classification: C, lastupdated: "2026-08-04", source: "1", unavailable: true}
+  dental: {classification: C, lastupdated: "2026-08-04", source: "1", unavailable: true}
+  medical: {classification: C, lastupdated: "2026-08-04", source: "1", unavailable: true}
+  nursing: {classification: C, lastupdated: "2026-08-04", source: "1", unavailable: true}
+  optometry_opticianry: {classification: C, lastupdated: "2026-08-04", source: "1", unavailable: true}
+  pharmacy: {classification: C, lastupdated: "2026-08-04", source: "1", unavailable: true}
+  traditional_chinese_medicine: {classification: C, lastupdated: "2026-08-04", source: "1", unavailable: true}
+# blank when hdbtype is available
+housingtype: {classification: C, code: "", desc: "", lastupdated: "2019-03-26", source: "1"}
+ltavocationallicences:
+  bavl: {classification: C, lastupdated: "2019-03-26", source: "1", unavailable: true}
+  bdvl: {classification: C, lastupdated: "2019-03-26", source: "1", unavailable: true}
+  odvl: {classification: C, lastupdated: "2019-03-26", source: "1", unavailable: true}
+  pdvl: {classification: C, lastupdated: "2019-03-26", source: "1", unavailable: true}
+  tdvl: {classification: C, lastupdated: "2019-03-26", source: "1", unavailable: true}
+marital: {classification: C, code: "2", desc: MARRIED, lastupdated: "2019-03-26", source: "1"}
+marriagecertno: {classification: C, lastupdated: "2019-03-26", source: "1", unavailable: true}
+marriagedate: {classification: C, lastupdated: "2019-03-26", source: "1", unavailable: true}
+marriedname: {classification: C, lastupdated: "2019-03-26", source: "1", unavailable: true}
+merdekagen: {classification: C, lastupdated: "2019-03-26", source: "1", unavailable: true}
+mobileno: {classification: C, lastupdated: "2019-03-26", source: "1", unavailable: true}
+name: {classification: C, lastupdated: "2019-03-26", source: "1", unavailable: true}
+nationality: {classification: C, code: SG, desc: SINGAPORE CITIZEN, lastupdated: "2019-03-26", source: "1"}
+noa: {classification: C, lastupdated: "2019-03-26", source: "1", unavailable: true}
+noa-basic: {classification: C, lastupdated: "2019-03-26", source: "1", unavailable: true}
+noahistory: {classification: C, lastupdated: "2019-03-26", source: "1", unavailable: true}
+noahistory-basic: {classification: C, lastupdated: "2019-03-26", source: "1", unavailable: true}
+# blank for SC/PR holders
+occupation: {classification: C, lastupdated: "2019-03-26", source: "1", value: ""}
+ownerprivate: {classification: C, lastupdated: "2019-03-26", source: "1", unavailable: true}
+partialuinfin: {classification: C, lastupdated: "2019-03-26", source: "1", value: ""}
+passexpirydate: {classification: C, lastupdated: "2019-03-26", source: "1", unavailable: true}
+passportexpirydate: {classification: C, lastupdated: "2019-03-26", source: "1", unavailable: true}
+passportnumber: {classification: C, lastupdated: "2019-03-26", source: "1", unavailable: true}
+passstatus: {classification: C, lastupdated: "2019-03-26", source: "1", unavailable: true}
+passtype: {classification: C, lastupdated: "2019-03-26", source: "1", unavailable: true}
+pioneergen: {classification: C, lastupdated: "2019-03-26", source: "1", unavailable: true}
+public_officer_employments: []
+race: {classification: C, code: CN, desc: CHINESE, lastupdated: "2019-03-26", source: "1"}
+regadd:
+  block: {value: "548"}
+  building: {value: ""}
+  classification: C
+  country: {code: SG, desc: SINGAPORE}
+  floor: {value: "09"}
+  lastupdated: "2019-03-26"
+  postal: {value: "460548"}
+  source: "1"
+  street: {value: BEDOK NORTH AVENUE 1}
+  type: SG
+  unit: {value: "128"}
+residentialstatus: {classification: C, code: C, desc: CITIZEN, lastupdated: "2019-03-26", source: "1"}
+secondaryrace: {classification: C, lastupdated: "2019-03-26", source: "1", unavailable: true}
+sex: {classification: C, code: F, desc: FEMALE, lastupdated: "2019-03-26", source: "1"}
+sponsoredchildrenrecords: []
+uinfin: {classification: C, lastupdated: "2019-03-26", source: "1", value: ""}
+vehicles: []

@@ -1,0 +1,26 @@
+{{define "layout"}}<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{template "title" .}} [mock] Singpass</title>
+<style>
+body { font-family: system-ui, sans-serif; max-width: 40rem; margin: 2rem auto; padding: 0 1rem; color: #1a1a1a; }
+header { border-bottom: 2px solid #c8102e; margin-bottom: 1.5rem; }
+.mock { color: #c8102e; font-weight: bold; }
+fieldset { border: 1px solid #ccc; margin: 1rem 0; }
+label { display: block; margin: 0.25rem 0; }
+.notice { background: #fff4e5; border-left: 4px solid #f0a020; padding: 0.5rem 1rem; }
+.problem { background: #fdecea; border-left: 4px solid #c8102e; padding: 0.5rem 1rem; white-space: pre-wrap; }
+button { margin-right: 0.5rem; padding: 0.4rem 1.2rem; }
+.badge { background: #c8102e; color: #fff; border-radius: 0.25rem; padding: 0.1rem 0.4rem; font-size: 0.85em; }
+table { border-collapse: collapse; width: 100%; }
+th, td { border-bottom: 1px solid #ddd; padding: 0.3rem; text-align: left; }
+</style>
+</head>
+<body>
+<header><p><span class="mock">[mock]</span> Singpass, for development and testing only</p></header>
+<main>{{template "content" .}}</main>
+</body>
+</html>
+{{end}}

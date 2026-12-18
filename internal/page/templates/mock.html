@@ -1,0 +1,6 @@
+{{define "mocknav"}}<nav><a href="/_mock/apps">Apps</a> · <a href="/_mock/users">Test users</a> · <a href="/_mock/requests">Requests</a> · <a href="/_mock/scenarios">Scenarios</a></nav>
+{{with .ConfigError}}<p class="problem">The mockpass config file is invalid, so logins and API calls fail until it is fixed:
+{{.}}</p>
+{{end}}{{with .Update}}<p class="notice">Mockpass {{.Latest}} is available. <a href="{{.NotesURL}}">Release notes</a></p>
+{{end}}{{end}}
+{{define "confignotice"}}<p class="notice">Changes here are saved straight into your mockpass config file, the same as editing it by hand.</p>{{end}}

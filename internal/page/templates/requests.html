@@ -1,0 +1,18 @@
+{{define "title"}}Requests{{end}}
+{{define "content"}}
+{{template "mocknav" .}}
+<h1>Requests</h1>
+<p>The last {{.Capacity}} requests to <code>/fapi</code> and the keys endpoint, newest first. Reload the page to see new requests.</p>
+{{range .Requests}}<details>
+<summary><code>{{.Time}} {{.Method}} {{.Target}}</code> → {{.Status}} ({{.Duration}})</summary>
+<p>Request</p>
+<pre>{{.RequestHeaders}}{{with .RequestBody}}
+
+{{.}}{{end}}</pre>
+<p>Response</p>
+<pre>{{.ResponseHeaders}}{{with .ResponseBody}}
+
+{{.}}{{end}}</pre>
+</details>
+{{else}}<p>No requests yet.</p>
+{{end}}{{end}}

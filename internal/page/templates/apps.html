@@ -1,0 +1,12 @@
+{{define "title"}}Apps{{end}}
+{{define "content"}}
+{{template "mocknav" .}}
+{{template "confignotice"}}
+<h1>Apps</h1>
+{{if .Saved}}<p class="notice">Saved. Mockpass reloads the config file within a second.</p>{{end}}
+<table>
+<tr><th>App name</th><th>Client ID</th><th>App type</th><th>Status</th></tr>
+{{range .Apps}}<tr><td><a href="/_mock/apps/{{.Index}}">{{if .Name}}{{.Name}}{{else}}(no name){{end}}</a></td><td><code>{{.ClientID}}</code></td><td>{{.AppType}}</td><td>{{if .Enabled}}Active{{else}}Inactive{{end}}</td></tr>
+{{end}}</table>
+<p><a href="/_mock/apps/new">Add app</a></p>
+{{end}}

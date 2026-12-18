@@ -1,0 +1,24 @@
+{
+  "keys": [
+    {
+      "alg": "ES256",
+      "crv": "P-256",
+      "d": "3nRL7i7FcFN6QH4o9HGCmCO-xO7aP304ZJd-A2o8jjA",
+      "kid": "mockpass-starter-sig",
+      "kty": "EC",
+      "use": "sig",
+      "x": "BWJNnrZ8a-X2iGxkrpm_1fu3gxh9tTdHeKHvaSngZY4",
+      "y": "8VBCTjfj-Mjtp2YdGjVpTY1Rr301b7NPn3OarVWt6tk"
+    },
+    {
+      "alg": "ECDH-ES+A256KW",
+      "crv": "P-256",
+      "d": "FrqVNUECfirlhUEWgMYcPPEO4k_bpBCUIck5fBnXQJc",
+      "kid": "mockpass-starter-enc",
+      "kty": "EC",
+      "use": "enc",
+      "x": "YbwWdwbT_SpFrSqBHQGwxC7nhuiuGd_K6A64coP9Q94",
+      "y": "2bFbyGVvAQkljtwghAvS218AIaMvKDssFNCkwT19QFk"
+    }
+  ]
+}

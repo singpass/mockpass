@@ -1,0 +1,53 @@
+{{define "title"}}{{if .New}}Add app{{else}}Edit app{{end}}{{end}}
+{{define "content"}}
+{{template "mocknav" .}}
+{{template "confignotice"}}
+<h1>{{if .New}}Add app{{else}}Edit app{{end}}</h1>
+{{range .Problems}}<p class="problem">{{.}}</p>
+{{end}}<form method="post" action="{{.Action}}">
+<input type="hidden" name="version" value="{{.Version}}">
+<fieldset>
+<legend>General</legend>
+<label>App name <input name="name" value="{{.Name}}" maxlength="100"></label>
+<label>App type <select name="appType">{{range .AppTypes}}<option value="{{.Value}}"{{if .Selected}} selected{{end}}>{{.Label}}</option>{{end}}</select></label>
+<label>Authentication context types (Login apps only)
+<select name="authenticationContextTypes" multiple size="6">{{range .ContextTypes}}<option value="{{.Value}}"{{if .Selected}} selected{{end}}>{{.Label}}</option>{{end}}</select></label>
+<label><input type="checkbox" name="enabled" value="true"{{if .Enabled}} checked{{end}}> Enabled</label>
+</fieldset>
+<fieldset>
+<legend>Configuration</legend>
+<label>Client ID <input name="clientId" value="{{.ClientID}}" size="34"></label>
+<label>Redirect URL(s), one per line <textarea name="redirectUrls" rows="3" cols="50">{{.RedirectURLs}}</textarea></label>
+<p>Token-based authentication</p>
+<label><input type="radio" name="jwksType" value="endpoint"{{if eq .JWKSType "endpoint"}} checked{{end}}> JWKS endpoint</label>
+<label><input name="jwksEndpoint" value="{{.JWKSEndpoint}}" size="50"></label>
+<label><input type="radio" name="jwksType" value="object"{{if eq .JWKSType "object"}} checked{{end}}> JWKS object</label>
+<label><textarea name="jwksObject" rows="8" cols="50">{{.JWKSObject}}</textarea></label>
+<label>Mobile app launch URL(s), one per line <textarea name="appLaunchUrls" rows="2" cols="50">{{.AppLaunchURLs}}</textarea></label>
+</fieldset>
+<fieldset>
+<legend>Scopes selection</legend>
+<label>Scope(s), separated by spaces <input name="scopes" value="{{.Scopes}}" size="50"></label>
+<label>App purpose(s) (Myinfo apps only) <textarea name="purpose" rows="3" cols="50" maxlength="350">{{.Purpose}}</textarea></label>
+<label><input type="checkbox" name="showConsent" value="true"{{if .ShowConsent}} checked{{end}}> Show consent page (Myinfo apps only, mock-only setting)</label>
+</fieldset>
+<fieldset>
+<legend>Security</legend>
+<label>Assurance level <select name="assuranceLevel" id="assurance-level">{{range .AssuranceLevels}}<option value="{{.Value}}"{{if .Selected}} selected{{end}}>{{.Label}}</option>{{end}}</select>
+<span class="badge" id="aal3-badge"{{if not .HighAssurance}} hidden{{end}}>AAL 3 on live Singpass needs PX Ops approval</span></label>
+<p>Changing the assurance level resets your allowed ACR values to their defaults.</p>
+<p>Allowed ACR values</p>
+{{range .AllowedACR}}<label><input type="checkbox" name="allowedAcr" value="{{.Value}}"{{if .Selected}} checked{{end}}> {{.Label}}</label>
+{{end}}<p>Authentication method</p>
+{{range .Methods}}<label><input type="checkbox" name="authenticationMethods" value="{{.Value}}"{{if .Selected}} checked{{end}}> {{.Label}}</label>
+{{end}}</fieldset>
+<button type="submit">Save</button> <a href="/_mock/apps">Cancel</a>
+</form>
+<script>
+document.getElementById("assurance-level").addEventListener("change", function (event) {
+  var defaults = { "1": ["1", "2"], "2": ["2"], "3": ["3"] }[event.target.value];
+  document.querySelectorAll('input[name="allowedAcr"]').forEach(function (box) { box.checked = defaults.indexOf(box.value) >= 0; });
+  document.getElementById("aal3-badge").hidden = event.target.value !== "3";
+});
+</script>
+{{end}}

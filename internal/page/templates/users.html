@@ -1,0 +1,12 @@
+{{define "title"}}Test users{{end}}
+{{define "content"}}
+{{template "mocknav" .}}
+{{template "confignotice"}}
+<h1>Test users</h1>
+{{if .Saved}}<p class="notice">Saved. Mockpass reloads the config file within a second.</p>{{end}}
+<table>
+<tr><th>NRIC/FIN</th><th>Name</th><th>Account type</th></tr>
+{{range .Users}}<tr><td><a href="/_mock/users/{{.Index}}"><code>{{.UINFIN}}</code></a></td><td>{{.Name}}</td><td>{{.AccountType}}</td></tr>
+{{end}}</table>
+<p><a href="/_mock/users/new">Add user</a></p>
+{{end}}
